@@ -1,0 +1,6 @@
+{
+  "name": "Loop AI",
+  "description": "تطبيق ذكاء اصطناعي متطور لتوليد النصوص، الأكواد، والصور في مكان واحد بدعم كامل للمحادثات المستمرة والإعدادات المخصصة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
